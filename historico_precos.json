@@ -738,12 +738,18 @@
         "ida": 405,
         "volta": 404,
         "total": 809
+      },
+      {
+        "quando": "28/11 19:26",
+        "ida": 405,
+        "volta": 409,
+        "total": 814
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "28/11 15:12",
-      "total": 809,
+      "quando": "28/11 19:26",
+      "total": 814,
       "ida": {
         "preco": 405,
         "companhia": "Gol",
@@ -753,11 +759,11 @@
         "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDUkVDcgcIARIDRk9SQAFIAXABmAEC&tfu=EgIIAQ"
       },
       "volta": {
-        "preco": 404,
-        "companhia": "Gol",
-        "saida": "04:45",
-        "chegada": "08:35",
-        "paradas": 1,
+        "preco": 409,
+        "companhia": "LATAM",
+        "saida": "14:30",
+        "chegada": "15:45",
+        "paradas": 0,
         "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTMxagcIARIDRk9ScgcIARIDUkVDQAFIAXABmAEC&tfu=EgIIAQ"
       }
     }
