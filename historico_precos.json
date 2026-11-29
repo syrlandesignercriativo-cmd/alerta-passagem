@@ -744,17 +744,23 @@
         "ida": 405,
         "volta": 409,
         "total": 814
+      },
+      {
+        "quando": "29/11 00:40",
+        "ida": 405,
+        "volta": 409,
+        "total": 814
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "28/11 19:26",
+      "quando": "29/11 00:40",
       "total": 814,
       "ida": {
         "preco": 405,
         "companhia": "Gol",
-        "saida": "04:45",
-        "chegada": "11:15",
+        "saida": "21:40",
+        "chegada": "01:35",
         "paradas": 1,
         "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDUkVDcgcIARIDRk9SQAFIAXABmAEC&tfu=EgIIAQ"
       },
