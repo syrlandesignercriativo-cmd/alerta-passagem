@@ -762,25 +762,31 @@
         "ida": 386,
         "volta": 385,
         "total": 771
+      },
+      {
+        "quando": "30/11 01:07",
+        "ida": 349,
+        "volta": 409,
+        "total": 758
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "29/11 19:37",
-      "total": 771,
+      "quando": "30/11 01:07",
+      "total": 758,
       "ida": {
-        "preco": 386,
-        "companhia": "Azul",
-        "saida": "17:40",
-        "chegada": "19:05",
-        "paradas": 0,
+        "preco": 349,
+        "companhia": "Gol",
+        "saida": "21:40",
+        "chegada": "01:35",
+        "paradas": 1,
         "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDUkVDcgcIARIDRk9SQAFIAXABmAEC&tfu=EgIIAQ"
       },
       "volta": {
-        "preco": 385,
+        "preco": 409,
         "companhia": "LATAM",
-        "saida": "14:30",
-        "chegada": "15:45",
+        "saida": "09:00",
+        "chegada": "10:15",
         "paradas": 0,
         "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTMxagcIARIDRk9ScgcIARIDUkVDQAFIAXABmAEC&tfu=EgIIAQ"
       }
@@ -806,10 +812,11 @@
       "Petrolina|2027-02-22|2027-03-01": 551,
       "Brasília|2027-04-29|2027-05-03": 469,
       "Salvador|2027-04-09|2027-04-11": 516,
-      "Petrolina|2027-03-05|2027-03-08": 529
+      "Petrolina|2027-03-05|2027-03-08": 529,
+      "Salvador|2027-04-29|2027-05-02": 516
     },
     "atual": {
-      "quando": "28/11 01:42",
+      "quando": "30/11 01:07",
       "ofertas": [
         {
           "cidade": "Brasília",
@@ -825,16 +832,16 @@
           "cidade": "Salvador",
           "codigo": "SSA",
           "preco": 516,
-          "ida": "2027-04-09",
-          "volta": "2027-04-11",
+          "ida": "2027-04-29",
+          "volta": "2027-05-02",
           "companhia": "Azul e Gol",
           "paradas": 0,
-          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTA0LTA5agcIARIDUkVDGhUSCjIwMjctMDQtMTFyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA5d3dsag"
+          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTA0LTI5agcIARIDUkVDGhUSCjIwMjctMDUtMDJyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA5d3dsag"
         },
         {
           "cidade": "Petrolina",
           "codigo": "PNZ",
-          "preco": 529,
+          "preco": 516,
           "ida": "2027-03-05",
           "volta": "2027-03-08",
           "companhia": "LATAM",
