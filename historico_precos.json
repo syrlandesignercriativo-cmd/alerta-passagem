@@ -774,25 +774,31 @@
         "ida": 386,
         "volta": 385,
         "total": 771
+      },
+      {
+        "quando": "01/12 03:39",
+        "ida": 410,
+        "volta": 409,
+        "total": 819
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "30/11 20:21",
-      "total": 771,
+      "quando": "01/12 03:39",
+      "total": 819,
       "ida": {
-        "preco": 386,
-        "companhia": "Azul",
-        "saida": "22:50",
-        "chegada": "00:10",
+        "preco": 410,
+        "companhia": "LATAM",
+        "saida": "03:50",
+        "chegada": "05:15",
         "paradas": 0,
         "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDUkVDcgcIARIDRk9SQAFIAXABmAEC&tfu=EgIIAQ"
       },
       "volta": {
-        "preco": 385,
-        "companhia": "Azul",
-        "saida": "05:40",
-        "chegada": "07:00",
+        "preco": 409,
+        "companhia": "LATAM",
+        "saida": "09:00",
+        "chegada": "10:15",
         "paradas": 0,
         "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTMxagcIARIDRk9ScgcIARIDUkVDQAFIAXABmAEC&tfu=EgIIAQ"
       }
@@ -819,40 +825,21 @@
       "Brasília|2027-04-29|2027-05-03": 469,
       "Salvador|2027-04-09|2027-04-11": 516,
       "Petrolina|2027-03-05|2027-03-08": 529,
-      "Salvador|2027-04-29|2027-05-02": 516
+      "Salvador|2027-04-29|2027-05-02": 516,
+      "Petrolina|2027-03-01|2027-03-08": 555
     },
     "atual": {
-      "quando": "30/11 01:07",
+      "quando": "01/12 03:39",
       "ofertas": [
-        {
-          "cidade": "Brasília",
-          "codigo": "BSB",
-          "preco": 469,
-          "ida": "2027-04-29",
-          "volta": "2027-05-03",
-          "companhia": "Gol",
-          "paradas": 0,
-          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTA0LTI5agcIARIDUkVDGhUSCjIwMjctMDUtMDNyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxaHlf"
-        },
-        {
-          "cidade": "Salvador",
-          "codigo": "SSA",
-          "preco": 516,
-          "ida": "2027-04-29",
-          "volta": "2027-05-02",
-          "companhia": "Azul e Gol",
-          "paradas": 0,
-          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTA0LTI5agcIARIDUkVDGhUSCjIwMjctMDUtMDJyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA5d3dsag"
-        },
         {
           "cidade": "Petrolina",
           "codigo": "PNZ",
-          "preco": 516,
-          "ida": "2027-03-05",
+          "preco": 555,
+          "ida": "2027-03-01",
           "volta": "2027-03-08",
           "companhia": "LATAM",
           "paradas": 0,
-          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAzLTA1agcIARIDUkVDGhUSCjIwMjctMDMtMDhyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZnBqdw"
+          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAzLTAxagcIARIDUkVDGhUSCjIwMjctMDMtMDhyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZnBqdw"
         }
       ]
     }
