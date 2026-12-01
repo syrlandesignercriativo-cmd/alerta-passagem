@@ -780,11 +780,17 @@
         "ida": 410,
         "volta": 409,
         "total": 819
+      },
+      {
+        "quando": "01/12 08:43",
+        "ida": 410,
+        "volta": 409,
+        "total": 819
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "01/12 03:39",
+      "quando": "01/12 08:43",
       "total": 819,
       "ida": {
         "preco": 410,
@@ -829,7 +835,7 @@
       "Petrolina|2027-03-01|2027-03-08": 555
     },
     "atual": {
-      "quando": "01/12 03:39",
+      "quando": "01/12 08:43",
       "ofertas": [
         {
           "cidade": "Petrolina",
