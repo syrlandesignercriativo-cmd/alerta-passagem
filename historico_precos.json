@@ -804,25 +804,31 @@
         "ida": 410,
         "volta": 440,
         "total": 850
+      },
+      {
+        "quando": "03/12 09:32",
+        "ida": 410,
+        "volta": 409,
+        "total": 819
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "02/12 15:09",
-      "total": 850,
+      "quando": "03/12 09:32",
+      "total": 819,
       "ida": {
         "preco": 410,
         "companhia": "LATAM",
-        "saida": "03:50",
-        "chegada": "05:15",
+        "saida": "11:05",
+        "chegada": "12:30",
         "paradas": 0,
         "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDUkVDcgcIARIDRk9SQAFIAXABmAEC&tfu=EgIIAQ"
       },
       "volta": {
-        "preco": 440,
-        "companhia": "Azul",
-        "saida": "05:40",
-        "chegada": "07:00",
+        "preco": 409,
+        "companhia": "LATAM",
+        "saida": "09:00",
+        "chegada": "10:15",
         "paradas": 0,
         "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTMxagcIARIDRk9ScgcIARIDUkVDQAFIAXABmAEC&tfu=EgIIAQ"
       }
@@ -850,20 +856,21 @@
       "Salvador|2027-04-09|2027-04-11": 516,
       "Petrolina|2027-03-05|2027-03-08": 529,
       "Salvador|2027-04-29|2027-05-02": 516,
-      "Petrolina|2027-03-01|2027-03-08": 555
+      "Petrolina|2027-03-01|2027-03-08": 555,
+      "Petrolina|2027-03-05|2027-03-12": 551
     },
     "atual": {
-      "quando": "01/12 08:43",
+      "quando": "03/12 09:32",
       "ofertas": [
         {
           "cidade": "Petrolina",
           "codigo": "PNZ",
-          "preco": 555,
-          "ida": "2027-03-01",
-          "volta": "2027-03-08",
+          "preco": 551,
+          "ida": "2027-03-05",
+          "volta": "2027-03-12",
           "companhia": "LATAM",
           "paradas": 0,
-          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAzLTAxagcIARIDUkVDGhUSCjIwMjctMDMtMDhyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZnBqdw"
+          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAzLTA1agcIARIDUkVDGhUSCjIwMjctMDMtMTJyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZnBqdw"
         }
       ]
     }
