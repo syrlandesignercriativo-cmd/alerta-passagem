@@ -822,11 +822,17 @@
         "ida": 410,
         "volta": 440,
         "total": 850
+      },
+      {
+        "quando": "04/12 08:29",
+        "ida": 410,
+        "volta": 440,
+        "total": 850
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "03/12 19:04",
+      "quando": "04/12 08:29",
       "total": 850,
       "ida": {
         "preco": 410,
@@ -872,17 +878,17 @@
       "Petrolina|2027-03-05|2027-03-12": 551
     },
     "atual": {
-      "quando": "03/12 09:32",
+      "quando": "04/12 08:29",
       "ofertas": [
         {
           "cidade": "Petrolina",
           "codigo": "PNZ",
           "preco": 551,
           "ida": "2027-03-05",
-          "volta": "2027-03-12",
+          "volta": "2027-03-08",
           "companhia": "LATAM",
           "paradas": 0,
-          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAzLTA1agcIARIDUkVDGhUSCjIwMjctMDMtMTJyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZnBqdw"
+          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAzLTA1agcIARIDUkVDGhUSCjIwMjctMDMtMDhyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZnBqdw"
         }
       ]
     }
