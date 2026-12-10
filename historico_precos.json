@@ -918,12 +918,18 @@
         "ida": 413,
         "volta": 953,
         "total": 1366
+      },
+      {
+        "quando": "09/12 21:50",
+        "ida": 413,
+        "volta": 450,
+        "total": 863
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "09/12 04:37",
-      "total": 1366,
+      "quando": "09/12 21:50",
+      "total": 863,
       "ida": {
         "preco": 413,
         "companhia": "LATAM",
@@ -933,10 +939,10 @@
         "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDUkVDcgcIARIDRk9SQAFIAXABmAEC&tfu=EgIIAQ"
       },
       "volta": {
-        "preco": 953,
-        "companhia": "LATAM",
-        "saida": "09:00",
-        "chegada": "10:15",
+        "preco": 450,
+        "companhia": "Azul",
+        "saida": "05:40",
+        "chegada": "07:00",
         "paradas": 0,
         "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTMxagcIARIDRk9ScgcIARIDUkVDQAFIAXABmAEC&tfu=EgIIAQ"
       }
