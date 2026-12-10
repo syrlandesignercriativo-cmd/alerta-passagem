@@ -930,12 +930,18 @@
         "ida": 413,
         "volta": 917,
         "total": 1330
+      },
+      {
+        "quando": "10/12 08:14",
+        "ida": 413,
+        "volta": 450,
+        "total": 863
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "10/12 03:11",
-      "total": 1330,
+      "quando": "10/12 08:14",
+      "total": 863,
       "ida": {
         "preco": 413,
         "companhia": "LATAM",
@@ -945,10 +951,10 @@
         "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDUkVDcgcIARIDRk9SQAFIAXABmAEC&tfu=EgIIAQ"
       },
       "volta": {
-        "preco": 917,
-        "companhia": "LATAM",
-        "saida": "09:00",
-        "chegada": "10:15",
+        "preco": 450,
+        "companhia": "Azul",
+        "saida": "05:40",
+        "chegada": "07:00",
         "paradas": 0,
         "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTMxagcIARIDRk9ScgcIARIDUkVDQAFIAXABmAEC&tfu=EgIIAQ"
       }
@@ -984,7 +990,7 @@
       "Salvador|2027-04-29|2027-05-05": 597
     },
     "atual": {
-      "quando": "10/12 03:11",
+      "quando": "10/12 08:14",
       "ofertas": [
         {
           "cidade": "Petrolina",
