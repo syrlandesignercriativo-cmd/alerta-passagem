@@ -942,11 +942,17 @@
         "ida": 413,
         "volta": 409,
         "total": 822
+      },
+      {
+        "quando": "11/12 04:59",
+        "ida": 413,
+        "volta": 409,
+        "total": 822
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "11/12 00:20",
+      "quando": "11/12 04:59",
       "total": 822,
       "ida": {
         "preco": 413,
@@ -998,7 +1004,7 @@
       "Salvador|2027-03-22|2027-03-30": 597
     },
     "atual": {
-      "quando": "11/12 00:20",
+      "quando": "11/12 04:59",
       "ofertas": [
         {
           "cidade": "Petrolina",
