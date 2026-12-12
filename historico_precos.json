@@ -960,11 +960,17 @@
         "ida": 378,
         "volta": 374,
         "total": 752
+      },
+      {
+        "quando": "12/12 05:08",
+        "ida": 378,
+        "volta": 374,
+        "total": 752
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "12/12 00:17",
+      "quando": "12/12 05:08",
       "total": 752,
       "ida": {
         "preco": 378,
@@ -1013,10 +1019,11 @@
       "Petrolina|2027-03-19|2027-03-22": 525,
       "Salvador|2027-04-29|2027-05-05": 597,
       "Petrolina|2027-03-12|2027-03-19": 553,
-      "Salvador|2027-03-22|2027-03-30": 597
+      "Salvador|2027-03-22|2027-03-30": 597,
+      "Salvador|2027-03-06|2027-03-08": 582
     },
     "atual": {
-      "quando": "12/12 00:17",
+      "quando": "12/12 05:08",
       "ofertas": [
         {
           "cidade": "Petrolina",
@@ -1027,6 +1034,16 @@
           "companhia": "LATAM",
           "paradas": 0,
           "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAzLTE5agcIARIDUkVDGhUSCjIwMjctMDMtMjJyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZnBqdw"
+        },
+        {
+          "cidade": "Salvador",
+          "codigo": "SSA",
+          "preco": 582,
+          "ida": "2027-03-06",
+          "volta": "2027-03-08",
+          "companhia": "Gol",
+          "paradas": 0,
+          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAzLTA2agcIARIDUkVDGhUSCjIwMjctMDMtMDhyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA5d3dsag"
         }
       ]
     }
