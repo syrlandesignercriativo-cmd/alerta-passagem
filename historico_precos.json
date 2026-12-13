@@ -972,11 +972,17 @@
         "ida": 378,
         "volta": 374,
         "total": 752
+      },
+      {
+        "quando": "13/12 03:20",
+        "ida": 378,
+        "volta": 374,
+        "total": 752
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "12/12 09:17",
+      "quando": "13/12 03:20",
       "total": 752,
       "ida": {
         "preco": 378,
@@ -1013,7 +1019,7 @@
       "Petrolina|2027-02-15|2027-02-22": 552,
       "Salvador|2027-04-22|2027-04-26": 555,
       "Salvador|2027-02-27|2027-03-06": 500,
-      "Petrolina|2027-02-22|2027-03-01": 551,
+      "Petrolina|2027-02-22|2027-03-01": 497,
       "Brasília|2027-04-29|2027-05-03": 469,
       "Salvador|2027-04-09|2027-04-11": 516,
       "Petrolina|2027-03-05|2027-03-08": 529,
@@ -1026,30 +1032,31 @@
       "Salvador|2027-04-29|2027-05-05": 597,
       "Petrolina|2027-03-12|2027-03-19": 553,
       "Salvador|2027-03-22|2027-03-30": 597,
-      "Salvador|2027-03-06|2027-03-08": 582
+      "Salvador|2027-03-06|2027-03-08": 582,
+      "Salvador|2027-04-03|2027-04-11": 543
     },
     "atual": {
-      "quando": "12/12 09:17",
+      "quando": "13/12 03:20",
       "ofertas": [
         {
           "cidade": "Petrolina",
           "codigo": "PNZ",
-          "preco": 525,
-          "ida": "2027-03-19",
-          "volta": "2027-03-22",
+          "preco": 497,
+          "ida": "2027-02-22",
+          "volta": "2027-03-01",
           "companhia": "LATAM",
           "paradas": 0,
-          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAzLTE5agcIARIDUkVDGhUSCjIwMjctMDMtMjJyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZnBqdw"
+          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAyLTIyagcIARIDUkVDGhUSCjIwMjctMDMtMDFyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZnBqdw"
         },
         {
           "cidade": "Salvador",
           "codigo": "SSA",
-          "preco": 582,
-          "ida": "2027-03-06",
-          "volta": "2027-03-08",
+          "preco": 543,
+          "ida": "2027-04-03",
+          "volta": "2027-04-11",
           "companhia": "Gol",
           "paradas": 0,
-          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAzLTA2agcIARIDUkVDGhUSCjIwMjctMDMtMDhyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA5d3dsag"
+          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTA0LTAzagcIARIDUkVDGhUSCjIwMjctMDQtMTFyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA5d3dsag"
         }
       ]
     }
