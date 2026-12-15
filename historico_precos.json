@@ -1002,14 +1002,20 @@
         "ida": 413,
         "volta": 409,
         "total": 822
+      },
+      {
+        "quando": "15/12 04:34",
+        "ida": 446,
+        "volta": 442,
+        "total": 888
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "14/12 07:39",
-      "total": 822,
+      "quando": "15/12 04:34",
+      "total": 888,
       "ida": {
-        "preco": 413,
+        "preco": 446,
         "companhia": "LATAM",
         "saida": "03:50",
         "chegada": "05:15",
@@ -1017,7 +1023,7 @@
         "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDUkVDcgcIARIDRk9SQAFIAXABmAEC&tfu=EgIIAQ"
       },
       "volta": {
-        "preco": 409,
+        "preco": 442,
         "companhia": "LATAM",
         "saida": "09:00",
         "chegada": "10:15",
@@ -1057,20 +1063,31 @@
       "Petrolina|2027-03-12|2027-03-19": 553,
       "Salvador|2027-03-22|2027-03-30": 597,
       "Salvador|2027-03-06|2027-03-08": 582,
-      "Salvador|2027-04-03|2027-04-11": 543
+      "Salvador|2027-04-03|2027-04-11": 543,
+      "Petrolina|2027-03-19|2027-03-26": 593
     },
     "atual": {
-      "quando": "14/12 07:39",
+      "quando": "15/12 04:34",
       "ofertas": [
         {
           "cidade": "Petrolina",
           "codigo": "PNZ",
-          "preco": 553,
+          "preco": 593,
           "ida": "2027-03-19",
-          "volta": "2027-03-22",
+          "volta": "2027-03-26",
           "companhia": "LATAM",
           "paradas": 0,
-          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAzLTE5agcIARIDUkVDGhUSCjIwMjctMDMtMjJyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZnBqdw"
+          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAzLTE5agcIARIDUkVDGhUSCjIwMjctMDMtMjZyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZnBqdw"
+        },
+        {
+          "cidade": "Salvador",
+          "codigo": "SSA",
+          "preco": 597,
+          "ida": "2027-03-22",
+          "volta": "2027-03-30",
+          "companhia": "Gol",
+          "paradas": 0,
+          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAzLTIyagcIARIDUkVDGhUSCjIwMjctMDMtMzByBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA5d3dsag"
         }
       ]
     }
