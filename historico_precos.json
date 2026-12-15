@@ -1008,14 +1008,20 @@
         "ida": 446,
         "volta": 442,
         "total": 888
+      },
+      {
+        "quando": "15/12 09:34",
+        "ida": 408,
+        "volta": 404,
+        "total": 812
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "15/12 04:34",
-      "total": 888,
+      "quando": "15/12 09:34",
+      "total": 812,
       "ida": {
-        "preco": 446,
+        "preco": 408,
         "companhia": "LATAM",
         "saida": "03:50",
         "chegada": "05:15",
@@ -1023,7 +1029,7 @@
         "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDUkVDcgcIARIDRk9SQAFIAXABmAEC&tfu=EgIIAQ"
       },
       "volta": {
-        "preco": 442,
+        "preco": 404,
         "companhia": "LATAM",
         "saida": "09:00",
         "chegada": "10:15",
@@ -1064,20 +1070,21 @@
       "Salvador|2027-03-22|2027-03-30": 597,
       "Salvador|2027-03-06|2027-03-08": 582,
       "Salvador|2027-04-03|2027-04-11": 543,
-      "Petrolina|2027-03-19|2027-03-26": 593
+      "Petrolina|2027-03-19|2027-03-26": 593,
+      "Petrolina|2027-03-15|2027-03-22": 545
     },
     "atual": {
-      "quando": "15/12 04:34",
+      "quando": "15/12 09:34",
       "ofertas": [
         {
           "cidade": "Petrolina",
           "codigo": "PNZ",
-          "preco": 593,
-          "ida": "2027-03-19",
-          "volta": "2027-03-26",
+          "preco": 545,
+          "ida": "2027-03-15",
+          "volta": "2027-03-22",
           "companhia": "LATAM",
           "paradas": 0,
-          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAzLTE5agcIARIDUkVDGhUSCjIwMjctMDMtMjZyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZnBqdw"
+          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAzLTE1agcIARIDUkVDGhUSCjIwMjctMDMtMjJyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZnBqdw"
         },
         {
           "cidade": "Salvador",
