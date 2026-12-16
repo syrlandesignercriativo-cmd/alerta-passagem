@@ -1020,14 +1020,20 @@
         "ida": 408,
         "volta": 404,
         "total": 812
+      },
+      {
+        "quando": "16/12 01:43",
+        "ida": 446,
+        "volta": 442,
+        "total": 888
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "15/12 13:42",
-      "total": 812,
+      "quando": "16/12 01:43",
+      "total": 888,
       "ida": {
-        "preco": 408,
+        "preco": 446,
         "companhia": "LATAM",
         "saida": "03:50",
         "chegada": "05:15",
@@ -1035,7 +1041,7 @@
         "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDUkVDcgcIARIDRk9SQAFIAXABmAEC&tfu=EgIIAQ"
       },
       "volta": {
-        "preco": 404,
+        "preco": 442,
         "companhia": "LATAM",
         "saida": "09:00",
         "chegada": "10:15",
@@ -1080,27 +1086,17 @@
       "Petrolina|2027-03-15|2027-03-22": 545
     },
     "atual": {
-      "quando": "15/12 09:34",
+      "quando": "16/12 01:43",
       "ofertas": [
         {
           "cidade": "Petrolina",
           "codigo": "PNZ",
-          "preco": 545,
-          "ida": "2027-03-15",
+          "preco": 593,
+          "ida": "2027-03-19",
           "volta": "2027-03-22",
           "companhia": "LATAM",
           "paradas": 0,
-          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAzLTE1agcIARIDUkVDGhUSCjIwMjctMDMtMjJyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZnBqdw"
-        },
-        {
-          "cidade": "Salvador",
-          "codigo": "SSA",
-          "preco": 597,
-          "ida": "2027-03-22",
-          "volta": "2027-03-30",
-          "companhia": "Gol",
-          "paradas": 0,
-          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAzLTIyagcIARIDUkVDGhUSCjIwMjctMDMtMzByBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA5d3dsag"
+          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAzLTE5agcIARIDUkVDGhUSCjIwMjctMDMtMjJyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZnBqdw"
         }
       ]
     }
