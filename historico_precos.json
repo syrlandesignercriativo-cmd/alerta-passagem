@@ -1086,12 +1086,18 @@
         "ida": 446,
         "volta": 442,
         "total": 888
+      },
+      {
+        "quando": "19/12 12:27",
+        "ida": 446,
+        "volta": 443,
+        "total": 889
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "18/12 22:59",
-      "total": 888,
+      "quando": "19/12 12:27",
+      "total": 889,
       "ida": {
         "preco": 446,
         "companhia": "LATAM",
@@ -1101,7 +1107,7 @@
         "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDUkVDcgcIARIDRk9SQAFIAXABmAEC&tfu=EgIIAQ"
       },
       "volta": {
-        "preco": 442,
+        "preco": 443,
         "companhia": "LATAM",
         "saida": "09:00",
         "chegada": "10:15",
