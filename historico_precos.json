@@ -1110,11 +1110,17 @@
         "ida": 446,
         "volta": 442,
         "total": 888
+      },
+      {
+        "quando": "20/12 16:54",
+        "ida": 446,
+        "volta": 442,
+        "total": 888
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "20/12 12:40",
+      "quando": "20/12 16:54",
       "total": 888,
       "ida": {
         "preco": 446,
