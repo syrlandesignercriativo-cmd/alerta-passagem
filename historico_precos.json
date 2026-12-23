@@ -1152,14 +1152,20 @@
         "ida": 408,
         "volta": 404,
         "total": 812
+      },
+      {
+        "quando": "23/12 00:16",
+        "ida": 446,
+        "volta": 443,
+        "total": 889
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "22/12 18:22",
-      "total": 812,
+      "quando": "23/12 00:16",
+      "total": 889,
       "ida": {
-        "preco": 408,
+        "preco": 446,
         "companhia": "LATAM",
         "saida": "03:50",
         "chegada": "05:15",
@@ -1167,7 +1173,7 @@
         "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDUkVDcgcIARIDRk9SQAFIAXABmAEC&tfu=EgIIAQ"
       },
       "volta": {
-        "preco": 404,
+        "preco": 443,
         "companhia": "LATAM",
         "saida": "09:00",
         "chegada": "10:15",
@@ -1213,19 +1219,8 @@
       "Petrolina|2027-03-22|2027-03-31": 593
     },
     "atual": {
-      "quando": "17/12 00:11",
-      "ofertas": [
-        {
-          "cidade": "Petrolina",
-          "codigo": "PNZ",
-          "preco": 593,
-          "ida": "2027-03-22",
-          "volta": "2027-03-31",
-          "companhia": "LATAM",
-          "paradas": 0,
-          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAzLTIyagcIARIDUkVDGhUSCjIwMjctMDMtMzFyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZnBqdw"
-        }
-      ]
+      "quando": "23/12 00:16",
+      "ofertas": []
     }
   }
 }
