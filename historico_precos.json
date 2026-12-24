@@ -1170,11 +1170,17 @@
         "ida": 408,
         "volta": 404,
         "total": 812
+      },
+      {
+        "quando": "24/12 00:10",
+        "ida": 408,
+        "volta": 404,
+        "total": 812
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "23/12 18:12",
+      "quando": "24/12 00:10",
       "total": 812,
       "ida": {
         "preco": 408,
@@ -1228,11 +1234,23 @@
       "Salvador|2027-04-03|2027-04-11": 543,
       "Petrolina|2027-03-19|2027-03-26": 593,
       "Petrolina|2027-03-15|2027-03-22": 545,
-      "Petrolina|2027-03-22|2027-03-31": 593
+      "Petrolina|2027-03-22|2027-03-31": 593,
+      "Petrolina|2027-04-02|2027-04-05": 593
     },
     "atual": {
-      "quando": "23/12 00:16",
-      "ofertas": []
+      "quando": "24/12 00:10",
+      "ofertas": [
+        {
+          "cidade": "Petrolina",
+          "codigo": "PNZ",
+          "preco": 593,
+          "ida": "2027-04-02",
+          "volta": "2027-04-05",
+          "companhia": "LATAM",
+          "paradas": 0,
+          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTA0LTAyagcIARIDUkVDGhUSCjIwMjctMDQtMDVyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZnBqdw"
+        }
+      ]
     }
   }
 }
