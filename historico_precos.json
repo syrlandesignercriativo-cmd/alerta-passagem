@@ -1242,11 +1242,17 @@
         "ida": 408,
         "volta": 404,
         "total": 812
+      },
+      {
+        "quando": "27/12 23:46",
+        "ida": 408,
+        "volta": 404,
+        "total": 812
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "27/12 17:30",
+      "quando": "27/12 23:46",
       "total": 812,
       "ida": {
         "preco": 408,
