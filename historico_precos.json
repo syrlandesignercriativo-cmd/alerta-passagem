@@ -1254,14 +1254,20 @@
         "ida": 408,
         "volta": 442,
         "total": 850
+      },
+      {
+        "quando": "28/12 21:34",
+        "ida": 377,
+        "volta": 442,
+        "total": 819
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "28/12 17:46",
-      "total": 850,
+      "quando": "28/12 21:34",
+      "total": 819,
       "ida": {
-        "preco": 408,
+        "preco": 377,
         "companhia": "Gol",
         "saida": "21:40",
         "chegada": "01:35",
