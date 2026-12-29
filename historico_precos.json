@@ -1266,18 +1266,24 @@
         "ida": 377,
         "volta": 442,
         "total": 819
+      },
+      {
+        "quando": "29/12 14:55",
+        "ida": 446,
+        "volta": 442,
+        "total": 888
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "29/12 01:37",
-      "total": 819,
+      "quando": "29/12 14:55",
+      "total": 888,
       "ida": {
-        "preco": 377,
-        "companhia": "Gol",
-        "saida": "21:40",
-        "chegada": "01:35",
-        "paradas": 1,
+        "preco": 446,
+        "companhia": "LATAM",
+        "saida": "03:50",
+        "chegada": "05:15",
+        "paradas": 0,
         "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDUkVDcgcIARIDRk9SQAFIAXABmAEC&tfu=EgIIAQ"
       },
       "volta": {
