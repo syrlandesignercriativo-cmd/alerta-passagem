@@ -1260,11 +1260,17 @@
         "ida": 377,
         "volta": 442,
         "total": 819
+      },
+      {
+        "quando": "29/12 01:37",
+        "ida": 377,
+        "volta": 442,
+        "total": 819
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "28/12 21:34",
+      "quando": "29/12 01:37",
       "total": 819,
       "ida": {
         "preco": 377,
@@ -1320,20 +1326,21 @@
       "Petrolina|2027-03-15|2027-03-22": 545,
       "Petrolina|2027-03-22|2027-03-31": 593,
       "Petrolina|2027-04-02|2027-04-05": 593,
-      "Petrolina|2027-03-29|2027-04-07": 593
+      "Petrolina|2027-03-29|2027-04-07": 593,
+      "Petrolina|2027-03-29|2027-04-05": 558
     },
     "atual": {
-      "quando": "25/12 00:00",
+      "quando": "29/12 01:37",
       "ofertas": [
         {
           "cidade": "Petrolina",
           "codigo": "PNZ",
-          "preco": 593,
+          "preco": 558,
           "ida": "2027-03-29",
-          "volta": "2027-04-07",
-          "companhia": "LATAM",
-          "paradas": 0,
-          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAzLTI5agcIARIDUkVDGhUSCjIwMjctMDQtMDdyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZnBqdw"
+          "volta": "2027-04-05",
+          "companhia": "Gol e LATAM",
+          "paradas": 2,
+          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTAzLTI5agcIARIDUkVDGhUSCjIwMjctMDQtMDVyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZnBqdw"
         }
       ]
     }
