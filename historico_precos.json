@@ -1314,11 +1314,17 @@
         "ida": 446,
         "volta": 442,
         "total": 888
+      },
+      {
+        "quando": "01/01 00:44",
+        "ida": 446,
+        "volta": 442,
+        "total": 888
       }
     ],
     "menor_total": 645,
     "atual": {
-      "quando": "31/12 18:48",
+      "quando": "01/01 00:44",
       "total": 888,
       "ida": {
         "preco": 446,
@@ -1381,27 +1387,17 @@
       "Salvador|2027-04-02|2027-04-11": 589
     },
     "atual": {
-      "quando": "31/12 00:38",
+      "quando": "01/01 00:44",
       "ofertas": [
         {
           "cidade": "Petrolina",
           "codigo": "PNZ",
           "preco": 558,
-          "ida": "2027-04-19",
-          "volta": "2027-04-27",
+          "ida": "2027-04-16",
+          "volta": "2027-04-19",
           "companhia": "Gol e LATAM",
           "paradas": 1,
-          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTA0LTE5agcIARIDUkVDGhUSCjIwMjctMDQtMjdyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZnBqdw"
-        },
-        {
-          "cidade": "Salvador",
-          "codigo": "SSA",
-          "preco": 589,
-          "ida": "2027-04-02",
-          "volta": "2027-04-11",
-          "companhia": "Gol",
-          "paradas": 0,
-          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTA0LTAyagcIARIDUkVDGhUSCjIwMjctMDQtMTFyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA5d3dsag"
+          "link": "https://www.google.com/travel/explore?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAxoVEgoyMDI3LTA0LTE2agcIARIDUkVDGhUSCjIwMjctMDQtMTlyBwgBEgNSRUNAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzA4ZnBqdw"
         }
       ]
     }
